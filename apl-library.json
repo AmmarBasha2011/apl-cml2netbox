@@ -1,0 +1,20 @@
+{
+  "name": "cml2netbox",
+  "package": "cml2netbox",
+  "version": "1.0.0",
+  "title": "مكتبة cml2netbox — مكتبة cml2netbox_pkg للغة APL للغة APL",
+  "description": "مكتبة cml2netbox_pkg للغة APL. كلمات عربية للغة APL تلف حزمة cml2netbox_pkg.",
+  "entry": "cml2netbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cml2netbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cml2netbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cml2netbox"
+}
